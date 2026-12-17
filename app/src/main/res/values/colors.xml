@@ -1,0 +1,11 @@
+<resources>
+    <color name="navy">#14213D</color>
+    <color name="blue">#2563EB</color>
+    <color name="light_blue">#EAF1FF</color>
+    <color name="background">#F7F8FC</color>
+    <color name="white">#FFFFFF</color>
+    <color name="dark">#172033</color>
+    <color name="gray">#667085</color>
+    <color name="border">#E4E7EC</color>
+    <color name="green">#16A34A</color>
+</resources>
